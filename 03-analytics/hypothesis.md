@@ -1,0 +1,28 @@
+# Hypothesis & Success Metrics (Module 3)
+
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** A frontline driver who uses RouteLogic to access a route, navigate between stops, and record deliveries in the field.
+- **Goal , what this user is ultimately trying to achieve:** Complete the assigned route efficiently, even when connectivity is poor.
+- **Friction / moment of misery , the specific pain blocking their goal:** When there’s no signal, the stop list may not load; if the app crashes, the remaining route can be lost, so drivers rely on screenshots, paper manifests, or calls to the office (UXR-03, UXR-06, UXR-12; BUG-2031, BUG-2050).
+- **Current workaround , the external tool or manual process they rely on (M2):** Screenshots, a paper manifest, and phone calls to the office. A driver also reported texting the dispatcher to mark a stop delivered.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must protect enterprise adoption and renewal by making the frontline route workflow dependable and fast, so drivers and dispatchers no longer have to rely on manual workarounds when routes change, connectivity drops, or stops are completed.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For fleet drivers and dispatchers at RouteLogic's B2B customers, we will deliver a dependable, easy-to-use core route experience that keeps route information available and current and makes essential stop tasks straightforward, because customers report that frontline friction is dragging down adoption, dispatchers do not trust stale status data, and at least one enterprise account says renewal is at risk while evaluating a leaner competitor.
+
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Kind of but there could be more to the story. It's clear from the feedback that the users have a difficult time finding the solutions they want to use. An additional element here could be that Velocity developed tools which just have not been adopted (yet) for one reason or another.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Yes it does but from the dispatcher's POV. The fact that the drivers follow a workaround probably results in extra work for the dispatchers  who are completing the compliance checks. Also, more errors result in more-difficult shift handoffs.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** Drivers/Compliance is the specific cell which mostly impacts the driver's friction
+
+## Step 3 · Craft your hypothesis
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** When there’s no signal, the stop list may not load; if the app crashes, the remaining route can be lost, so drivers rely on screenshots, paper manifests, or calls to the office (UXR-03, UXR-06, UXR-12; BUG-2031, BUG-2050).
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** 14 minutes to complete compliance step, low CSAT (2.1) from drivers on compliance functionality
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Driver; this confirms that the app usage in the field is problematic for the drivers.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Low usability of app during the delivery process, frustrating drivers and causing more work for them and dispatchers.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Streamlined and easy deliveries while capturing the right task completion so that dispatchers have less nonvalue added work
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Average time for dispatch step completion; driver CSAT for Compliance tool
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Core NPS
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Increase NPS by 20 points measuring 100 users.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on low CSAT and poor benchmarking of compliance step for dispatchers, I believe that solving the field performance of the app for drivers will result in decreased time to complete compliance and higher CSAT from drivers, as measured by 50% + reduction in compliance time and 1.0 increase (5 point scale) in driver satisfaction with compliance functionality.
